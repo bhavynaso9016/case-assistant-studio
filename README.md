@@ -1,5 +1,9 @@
 # Case Assistant Studio
 
+### Development Approach
+
+This project was developed by Bhavyan Asodariya using Python, FastAPI and the Anthropic Claude API. AI-assisted development tools were used during implementation and debugging, while the architecture, feature integration, testing and technical decisions were reviewed and validated as part of the development process.
+
 A small tool for setting up, testing and sharing **custom AI assistants** (similar to custom GPTs or Claude Projects) for everyday consulting work, such as summarising interview notes, writing slide headlines or turning meeting notes into action items.
 
 Each assistant is a short YAML file. The studio runs it on the **Claude API**, adds relevant knowledge files to the prompt, checks the output format, and makes it available through a **web UI**, a **REST API**, a **CLI** and an **n8n workflow**. Prompt changes can be compared with **prompt experiments** before an assistant is shared with a team.
