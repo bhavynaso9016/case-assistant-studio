@@ -1,0 +1,25 @@
+name: headline-variants
+assistant: slide-headline-writer
+variants:
+  - name: baseline
+  - name: numbers-first
+    append: Put the most important number from the input into the first headline.
+  - name: strict-short
+    append: The first headline must be 10 words or fewer. No alternatives longer than 12 words.
+cases:
+  - input: |
+      Online share of revenue grew from 18% to 31% between 2022 and 2025.
+      Store traffic fell by 12% in the same period.
+      Two competitors closed 40 stores in 2025.
+    checks:
+      - {type: headline_max_words, value: 15}
+      - {type: has_number}
+      - {type: not_contains, value: ["In conclusion", "Overview"]}
+  - input: |
+      Customer churn is highest in the first 90 days.
+      Onboarding calls reduced early churn by a third in the pilot region.
+      Only 20% of new customers currently get an onboarding call.
+    checks:
+      - {type: headline_max_words, value: 15}
+      - {type: contains_any, value: ["onboarding", "Onboarding"]}
+      - {type: max_words, value: 80}

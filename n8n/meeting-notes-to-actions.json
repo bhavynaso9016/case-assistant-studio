@@ -1,0 +1,52 @@
+{
+  "name": "Meeting notes to action items",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "meeting-notes",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "id": "5f0c3c2e-1a11-4c55-9d3e-000000000001",
+      "name": "Receive notes",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [0, 0],
+      "webhookId": "5f0c3c2e-1a11-4c55-9d3e-0000000000aa"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://localhost:8000/api/assistants/meeting-to-actions/chat",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ message: $json.body.notes }) }}",
+        "options": {}
+      },
+      "id": "5f0c3c2e-1a11-4c55-9d3e-000000000002",
+      "name": "Case Assistant Studio",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [240, 0]
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ JSON.stringify({ summary: $json.data.summary, decisions: $json.data.decisions, action_items: $json.data.action_items, format_ok: $json.format_ok }) }}",
+        "options": {}
+      },
+      "id": "5f0c3c2e-1a11-4c55-9d3e-000000000003",
+      "name": "Return action items",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.1,
+      "position": [480, 0]
+    }
+  ],
+  "connections": {
+    "Receive notes": {"main": [[{"node": "Case Assistant Studio", "type": "main", "index": 0}]]},
+    "Case Assistant Studio": {"main": [[{"node": "Return action items", "type": "main", "index": 0}]]}
+  },
+  "settings": {"executionOrder": "v1"},
+  "active": false
+}

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Case Assistant Studio</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <header>
+    <h1>Case Assistant Studio</h1>
+    <span id="provider" class="badge">loading…</span>
+  </header>
+  <main>
+    <aside>
+      <h2>Assistants</h2>
+      <ul id="assistants"></ul>
+    </aside>
+    <section id="workspace">
+      <div id="intro">
+        <h2 id="a-name">Pick an assistant</h2>
+        <p id="a-desc">Choose an assistant on the left, paste your notes and press Send.</p>
+        <div id="starters"></div>
+      </div>
+      <textarea id="message" rows="9" placeholder="Paste notes or bullets here…" disabled></textarea>
+      <div class="row">
+        <button id="send" disabled>Send</button>
+        <button id="export" class="secondary" disabled>Setup sheet</button>
+        <span id="status" role="status"></span>
+      </div>
+      <div id="error" class="error" hidden></div>
+      <pre id="answer" hidden></pre>
+      <div id="rate" class="row" hidden>
+        <span class="meta">Was this useful?</span>
+        <button id="up" class="secondary" aria-label="Useful">👍</button>
+        <button id="down" class="secondary" aria-label="Not useful">👎</button>
+        <input id="comment" placeholder="What was wrong? (optional)" maxlength="1000">
+      </div>
+      <p id="meta" class="meta"></p>
+    </section>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>
