@@ -116,13 +116,4 @@ What was checked manually on 2026-12-02 and 2026-12-06: the web UI in headless C
 
 **Limitations:** without an API key the studio uses the mock provider, whose replies are placeholders. The Claude integration is tested against a fake SDK client, not against the live API, so the first live run should be checked with a real key. Keyword retrieval is intentionally simple and works best with short, well-structured knowledge files. There is no login, so run it locally or behind company access control.
 
-## Relevance to the BCG Applied AI role
 
-| Job requirement | Where it shows up |
-|---|---|
-| Set up custom GPTs, prompt optimisation | assistant configs, setup sheet export, prompt experiments |
-| Simple API-based integrations | REST API, Claude SDK integration, n8n webhook workflow |
-| Build and test prototypes, iterate on feedback | consultant ratings that become experiment cases, experiment reports, offline mode |
-| Agent and workflow design, structured experimentation | JSON outputs for downstream automation, variant comparison |
-| Operational support and onboarding | web UI for non-technical users, `docs/ONBOARDING.md`, actionable error hints |
-| Python, JavaScript, Claude, n8n | backend, frontend, provider and workflow |
