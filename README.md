@@ -114,6 +114,5 @@ The tests cover config validation, knowledge retrieval, prompt building, JSON pa
 
 What was checked manually on 2026-12-02 and 2026-12-06: the web UI in headless Chromium (assistant selection, sending, export, empty-input error, feedback buttons, no JavaScript errors), the CLI commands above, and the n8n workflow imported and published in n8n 2.50 and called end to end through its webhook.
 
-**Limitations:** without an API key the studio uses the mock provider, whose replies are placeholders. The Claude integration is tested against a fake SDK client, not against the live API, so the first live run should be checked with a real key. Keyword retrieval is intentionally simple and works best with short, well-structured knowledge files. There is no login, so run it locally or behind company access control.
 
 
