@@ -1,0 +1,11 @@
+.env
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.venv/
+reports/*.csv
+reports/*.md
+reports/*.jsonl
+reports/*.docx
+reports/*.xlsx
+data/followups.db

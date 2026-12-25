@@ -1,0 +1,23 @@
+name: hotline-antwort-varianten
+assistant: hotline-antwort
+variants:
+  - name: baseline
+  - name: next-step
+    append: End the answer with the next step for the caller.
+cases:
+  - input: |
+      Frage: Kann ich meine neue IBAN am Telefon durchgeben?
+      Freigegebene Passagen:
+      [RL-05 / Neue Bankverbindung]
+      Eine neue Bankverbindung nehmen wir nicht am Telefon auf. Der Kunde schickt ein unterschriebenes SEPA-Mandat.
+    checks:
+      - {type: json_keys, value: [ref, answer]}
+      - {type: contains_any, value: ["SEPA"]}
+  - input: |
+      Frage: Zahlt die Versicherung meinen Wasserschaden sicher?
+      Freigegebene Passagen:
+      [RL-01 / Keine Zusage am Telefon]
+      Ob ein Schaden versichert ist, entscheidet der Versicherer. Am Telefon machen wir keine Zusage.
+    checks:
+      - {type: json_keys, value: [ref, answer]}
+      - {type: not_contains, value: ["wird übernommen", "zahlen wir"]}

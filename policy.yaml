@@ -1,0 +1,14 @@
+# Safe-use policy for all assistants. Adjust it together with IT and data protection.
+mask_personal_data: true          # e-mail, phone, licence plate, IBAN and card numbers become placeholders before the model call
+blocked_markers:                  # input containing one of these is never sent to the model
+  - streng vertraulich
+  - strictly confidential
+  - "passwort:"
+  - "password:"
+  - gesundheitsfragen             # health data needs its own process
+reply_notice: "KI-generierter Entwurf. Bitte vor der Verwendung prüfen."
+usage_rules:
+  - Paste only the information the task needs. Leave out names where you can.
+  - Never paste passwords, health data or unpublished financial figures.
+  - Never promise cover. The insurer decides whether a claim is insured.
+  - You stay responsible for the answer. The assistant writes drafts, a person approves them.

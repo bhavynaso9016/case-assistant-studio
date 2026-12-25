@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Case Assistant Studio</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <header>
+    <h1>Case Assistant Studio</h1>
+    <span id="provider" class="badge">lädt…</span>
+    <nav aria-label="Bereiche">
+      <button data-tab="hotline" class="active">Hotline</button>
+      <button data-tab="claims">Schadenmeldung</button>
+      <button data-tab="followups">Wiedervorlage</button>
+      <button data-tab="assistants">Assistenten</button>
+    </nav>
+  </header>
+  <main>
+    <div id="error" class="error" role="alert" hidden></div>
+
+    <section id="tab-hotline">
+      <h2>Antwort für das Telefonat finden</h2>
+      <p class="meta">Durchsucht nur freigegebene und gültige Richtlinien.</p>
+      <form id="hotline-form" class="row">
+        <input id="question" class="grow" placeholder="Zum Beispiel: Kann ich meine neue IBAN am Telefon durchgeben?" aria-label="Frage" maxlength="500" required>
+        <button>Suchen</button>
+      </form>
+      <div id="hotline-result"></div>
+    </section>
+
+    <section id="tab-claims" hidden>
+      <h2>Schadenmeldung auslesen</h2>
+      <div class="row" id="claim-examples"></div>
+      <textarea id="claim-text" rows="9" placeholder="Nachricht des Kunden einfügen" aria-label="Nachricht des Kunden"></textarea>
+      <div class="row"><button id="claim-run">Angaben übernehmen</button></div>
+      <div id="claim-result"></div>
+    </section>
+
+    <section id="tab-followups" hidden>
+      <h2>Offene Punkte</h2>
+      <div class="row">
+        <button id="brief">Besprechungsblatt anzeigen</button>
+        <a class="button secondary" href="/api/followups/brief.docx">Als Word</a>
+        <a class="button secondary" href="/api/followups/list.xlsx">Liste als Excel</a>
+      </div>
+      <pre id="brief-text" hidden></pre>
+      <div class="scroll"><table>
+        <thead><tr><th>Termin</th><th>Thema</th><th>Zuständig</th><th>Quelle</th><th></th></tr></thead>
+        <tbody id="items"></tbody>
+      </table></div>
+    </section>
+
+    <section id="tab-assistants" hidden>
+      <h2>Assistenten</h2>
+      <div class="row">
+        <select id="assistant" aria-label="Assistent"></select>
+        <button id="example" class="secondary">Beispiel</button>
+        <button id="guide" class="secondary">Anleitung</button>
+      </div>
+      <p id="a-desc" class="meta"></p>
+      <textarea id="message" rows="6" aria-label="Nachricht"></textarea>
+      <div class="row"><button id="send">Senden</button></div>
+      <pre id="answer" hidden></pre>
+      <ol id="steps" class="meta"></ol>
+      <div id="rate" class="row" hidden>
+        <span class="meta">War das hilfreich?</span>
+        <button class="secondary" data-rating="up">Ja</button>
+        <button class="secondary" data-rating="down">Nein</button>
+        <input id="comment" class="grow" placeholder="Was war falsch? (optional)" aria-label="Kommentar" maxlength="1000">
+      </div>
+      <p id="meta" class="meta"></p>
+    </section>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>

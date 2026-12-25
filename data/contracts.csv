@@ -1,0 +1,5 @@
+contract_no,customer_no,branch,insurer,object,start,end,deductible
+V-204815,K-3107,kfz,Beispiel Versicherung AG,C-AB 1234,2024-01-01,2026-12-31,300 €
+V-198220,K-2894,leitungswasser,Muster Assekuranz,"Lindenweg 4, 09112 Chemnitz",2021-07-01,2027-06-30,150 €
+V-211047,K-3350,einbruch,Muster Assekuranz,"Bergstraße 18, 09113 Chemnitz",2025-03-15,2027-03-14,0 €
+V-187702,K-2411,kfz,Beispiel Versicherung AG,Z-KL 88,2020-01-01,2025-12-31,500 €

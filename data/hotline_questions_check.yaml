@@ -1,0 +1,13 @@
+# Check set: written after the search and its search terms were finished, and not used for tuning.
+- {question: "Der andere Fahrer ist abgehauen", expected: "RL-02 / Polizei rufen"}
+- {question: "Wer bezahlt die kaputte Waschmaschine nach dem Rohrbruch in der Mietwohnung?", expected: "RL-04 / Mietwohnung"}
+- {question: "Kann mein Mann für mich anrufen und nach dem Beitrag fragen?", expected: "RL-07 / Auskunft an Dritte"}
+- {question: "Welche Frist gilt, wenn ich die Autoversicherung wechseln will?", expected: "RL-06 / Kfz-Vertrag kündigen"}
+- {question: "Ich brauche die eVB heute noch für die Zulassungsstelle", expected: "RL-03 / eVB-Nummer ausgeben"}
+- {question: "Darf ich selbst einen Installateur rufen?", expected: "RL-04 / Notdienst und Trocknung"}
+- {question: "Ich habe ein neues Konto bei einer anderen Bank", expected: "RL-05 / Neue Bankverbindung"}
+- {question: "Der Beitrag ist im neuen Jahr gestiegen, kann ich kündigen?", expected: "RL-06 / Kündigung nach Beitragserhöhung"}
+- {question: "Ich habe meine Kundennummer vergessen", expected: "RL-07 / Identität prüfen"}
+- {question: "Wie hoch ist die Rente mit 67?", expected: null}
+- {question: "Ist mein Handy im Urlaub gegen Diebstahl versichert?", expected: null}
+- {question: "Könnt ihr mir eine Zahnzusatzversicherung empfehlen?", expected: null}

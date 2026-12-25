@@ -1,0 +1,4 @@
+id: approved-guidelines
+name: Approved guidelines
+description: Lets an assistant search the approved and currently valid hotline guidelines.
+tools: [search_guidelines]

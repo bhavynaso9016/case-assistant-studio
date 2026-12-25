@@ -1,0 +1,4 @@
+id: contract-data
+name: Contract lookup
+description: Lets an assistant read one contract by contract number, customer number or licence plate.
+tools: [lookup_contract]

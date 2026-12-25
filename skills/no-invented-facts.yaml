@@ -1,0 +1,7 @@
+id: no-invented-facts
+name: No invented facts
+description: Shared rule set that stops assistants from inventing figures, dates, names or rules.
+version: 3
+instructions: |
+  Only state figures, dates, names and rules that appear in the input or in a tool result.
+  If something is missing, say so instead of guessing.

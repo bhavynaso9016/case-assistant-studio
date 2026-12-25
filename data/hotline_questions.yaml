@@ -1,0 +1,30 @@
+# Questions used while building the search. expected: guideline / heading, or null when no approved answer exists.
+- {question: "Kunde hatte einen Wildunfall, was braucht er?", expected: "RL-02 / Polizei rufen"}
+- {question: "Darf der Kunde sein Auto einfach in seine Werkstatt bringen?", expected: "RL-02 / Werkstatt"}
+- {question: "Wie bekomme ich eine eVB für mein neues Auto?", expected: "RL-03 / eVB-Nummer ausgeben"}
+- {question: "Rohrbruch in der Küche, was soll der Kunde zuerst machen?", expected: "RL-04 / Sofortmaßnahmen"}
+- {question: "Darf ich nach dem Wasserschaden gleich mit der Trocknung anfangen?", expected: "RL-04 / Notdienst und Trocknung"}
+- {question: "Ich wohne zur Miete und habe einen Wasserschaden am Hausrat", expected: "RL-04 / Mietwohnung"}
+- {question: "Kunde ist umgezogen und nennt die neue Anschrift", expected: "RL-05 / Neue Adresse"}
+- {question: "Kann ich meine neue IBAN am Telefon durchgeben?", expected: "RL-05 / Neue Bankverbindung"}
+- {question: "Bis wann kann ich meine Kfz-Versicherung kündigen?", expected: "RL-06 / Kfz-Vertrag kündigen"}
+- {question: "Mein Beitrag ist teurer geworden, kann ich raus?", expected: "RL-06 / Kündigung nach Beitragserhöhung"}
+- {question: "Die Ehefrau fragt nach dem Vertrag ihres Mannes", expected: "RL-07 / Auskunft an Dritte"}
+- {question: "Übernimmt die Versicherung den Schaden sicher?", expected: "RL-01 / Keine Zusage am Telefon"}
+- {question: "Welche Fotos und Belege braucht ihr?", expected: "RL-01 / Fotos und Belege"}
+- {question: "Ich bin krank und will meine Reise stornieren", expected: null}
+- {question: "Steinschlag in der Windschutzscheibe, zahlt der Kunde etwas?", expected: null}
+- {question: "Wie hoch ist der Zinssatz für ein Tagesgeldkonto?", expected: null}
+- {question: "Bietet ihr auch eine Krankenversicherung für Hunde an?", expected: null}
+- {question: "Ein Reh ist mir vors Auto gelaufen", expected: "RL-02 / Polizei rufen"}
+- {question: "Der Unfallgegner ist einfach weggefahren", expected: "RL-02 / Polizei rufen"}
+- {question: "Welche Daten brauche ich vom Unfallgegner?", expected: "RL-02 / Angaben zum Unfallgegner"}
+- {question: "Ich habe mein Auto verkauft und abgemeldet", expected: "RL-03 / Fahrzeug abmelden"}
+- {question: "Soll ich das nasse Laminat wegwerfen?", expected: "RL-01 / Fotos und Belege"}
+- {question: "Reicht eine Kündigung per Mail?", expected: "RL-06 / Form der Kündigung"}
+- {question: "Meine Mutter möchte wissen, was in meinem Vertrag steht", expected: "RL-07 / Auskunft an Dritte"}
+- {question: "Ich ziehe nächsten Monat um", expected: "RL-05 / Neue Adresse"}
+- {question: "Könnt ihr mir am Telefon sagen, wie viel ich bekomme?", expected: "RL-01 / Keine Zusage am Telefon"}
+- {question: "Welche Öffnungszeiten habt ihr an Silvester?", expected: null}
+- {question: "Brauche ich eine Berufsunfähigkeitsversicherung?", expected: null}
+- {question: "Muss ich die Hausratversicherung für mein Fahrrad erweitern?", expected: null}

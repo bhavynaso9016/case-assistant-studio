@@ -1,0 +1,35 @@
+# Which details each claim type needs, in the order of importance. Edit this file with the claims department.
+# kind: date | time | plate_other | reference | yes_no | sentence  (yes_no and sentence search for the given words)
+- id: kfz
+  name: Kfz-Unfall
+  words: [unfall, aufgefahren, angefahren, kotflügel, stoßstange, auto, fahrzeug, parkschaden, kennzeichen]
+  urgent: [krankenhaus, schwer verletzt]  # a person should call at once
+  fields:
+    - {key: date, label: Schadendatum, kind: date, question: "An welchem Tag ist der Schaden passiert?"}
+    - {key: place, label: Schadenort, kind: sentence, words: [straße, platz, parkplatz, kreuzung, ampel, autobahn], question: "Wo genau ist der Unfall passiert?"}
+    - {key: other_plate, label: Kennzeichen des Gegners, kind: plate_other, question: "Welches Kennzeichen hat das andere Fahrzeug?"}
+    - {key: police, label: Polizei, kind: yes_no, words: [polizei], question: "War die Polizei vor Ort? Wenn ja, wie lautet das Aktenzeichen?"}
+    - {key: damage, label: Beschädigung, kind: sentence, words: [gerissen, verkratzt, delle, kaputt, beschädigt, gebrochen], question: "Was ist am Fahrzeug beschädigt?"}
+    - {key: injured, label: Verletzte, kind: yes_no, words: [verletzt], question: "Wurde jemand verletzt?"}
+    - {key: time, label: Uhrzeit, kind: time, question: "Um wie viel Uhr war das ungefähr?", required: false}
+    - {key: photos, label: Fotos, kind: yes_no, words: [foto, bilder], question: "Können Sie uns Fotos vom Schaden schicken?", required: false}
+- id: leitungswasser
+  name: Leitungswasserschaden
+  words: [wasser, rohr, spüle, geplatzt, leck, nass, überschwemmt]
+  urgent: [läuft noch, läuft weiter]
+  fields:
+    - {key: date, label: Schadendatum, kind: date, question: "An welchem Tag ist der Schaden passiert?"}
+    - {key: stopped, label: Wasser abgestellt, kind: yes_no, words: [abgestellt, zugedreht, gestoppt], question: "Ist das Wasser abgestellt?"}
+    - {key: cause, label: Ursache, kind: sentence, words: [geplatzt, undicht, verstopft, defekt, gerissen], question: "Woher kam das Wasser?"}
+    - {key: rooms, label: Betroffene Räume, kind: sentence, words: [küche, bad, flur, keller, zimmer], question: "Welche Räume sind betroffen?"}
+    - {key: ownership, label: Eigentum oder Miete, kind: sentence, words: [miete, mieter, vermieter, eigentum, eigentümer], question: "Wohnen Sie zur Miete oder im Eigentum?"}
+    - {key: photos, label: Fotos, kind: yes_no, words: [foto, bilder], question: "Können Sie uns Fotos vom Schaden schicken?"}
+- id: einbruch
+  name: Einbruchdiebstahl
+  words: [einbruch, eingebrochen, gestohlen, aufgehebelt, diebstahl, schmuck]
+  fields:
+    - {key: date, label: Schadendatum, kind: date, question: "An welchem Tag wurde der Einbruch bemerkt?"}
+    - {key: police_ref, label: Aktenzeichen der Polizei, kind: reference, question: "Wie lautet das Aktenzeichen der Polizei?"}
+    - {key: entry, label: Art des Einbruchs, kind: sentence, words: [aufgehebelt, eingeschlagen, aufgebrochen, fenster, tür], question: "Wie sind die Täter hineingekommen?"}
+    - {key: items, label: Fehlende Gegenstände, kind: sentence, words: [fehlen, fehlt, gestohlen, entwendet], question: "Welche Gegenstände fehlen?"}
+    - {key: proof, label: Kaufbelege, kind: yes_no, words: [beleg, rechnung, quittung], question: "Haben Sie Kaufbelege oder Fotos der fehlenden Gegenstände?"}

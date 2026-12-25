@@ -1,0 +1,20 @@
+id: schadenmeldung
+name: Schadenmeldung auslesen
+department: Schadenabteilung
+description: Liest fehlende Angaben aus einer Schadenmeldung aus und belegt jede Angabe mit einem Zitat.
+instructions: |
+  You read a claim message from a customer. The user lists the details that are still open.
+  - fields: object with one entry per detail you find, using the given key. Each entry is an object with
+    "value" (short, in German, dates as YYYY-MM-DD) and "quote" (the exact words from the message).
+  Leave out every detail the message does not state. Do not conclude anything from missing information.
+skills: [no-invented-facts, no-cover-promise]
+example_input: |
+  Gesuchte Angaben:
+  - place: Schadenort
+
+  Nachricht:
+  Mir ist vor dem Baumarkt in Chemnitz jemand ins Auto gefahren.
+output:
+  format: json
+  json_keys: [fields]
+max_tokens: 1200

@@ -1,0 +1,5 @@
+id: no-cover-promise
+name: No promise of cover
+description: The insurer decides about cover, so assistants never promise a payment or an amount.
+instructions: |
+  Never say that a claim is insured, how much will be paid or that the insurer will accept it.

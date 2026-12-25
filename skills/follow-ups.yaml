@@ -1,0 +1,4 @@
+id: follow-ups
+name: Follow-up list
+description: Lets an assistant read open points with owner, due date and source.
+tools: [list_followups]
